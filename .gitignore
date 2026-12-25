@@ -1,0 +1,19 @@
+# Secretos
+.env
+.env.*
+
+# Backend
+backend/target/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.angular/
+
+# Ajustes personales e IDE
+CLAUDE.md
+.claude/
+specs/
+.idea/
+.vscode/
+*.iml
